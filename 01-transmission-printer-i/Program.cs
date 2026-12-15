@@ -4,8 +4,8 @@ class Program
 {
     static void Main()
     {
-        PrintTransmission("the system is running");
-        PrintTransmission("Route 1", "Signal received");
+        PrintTransmission("The system is running");
+        PrintTransmission("Router 1", "Signal received");
     }
     static void PrintTransmission(string message)
     {

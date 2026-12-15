@@ -14,3 +14,4 @@ public class Creature
     // TODO: Det er valgfritt om konvertering/parsing legges her
     // eller i egne metoder/klasser.
 }
+
